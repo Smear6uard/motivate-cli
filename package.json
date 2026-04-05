@@ -1,0 +1,25 @@
+{
+  "name": "motivate-cli",
+  "version": "1.0.0",
+  "description": "Print random motivational quotes to the terminal",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "motivate": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run"
+  },
+  "keywords": ["cli", "motivational", "quotes"],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.4.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0",
+    "vitest": "^3.0.0"
+  }
+}
